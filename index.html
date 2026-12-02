@@ -1,1 +1,78 @@
-https://github.com/xnan4373-code/Borough-park-Brooklyn.git
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borough Park, Brooklyn - Economic Mobility</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; background-color: #f9f9f9; }
+        .header { background-color: #1a365d; color: white; text-align: center; padding: 40px 20px; }
+        .header h1 { margin: 0 0 10px 0; font-size: 28px; }
+        .header p { margin: 5px 0; color: #e2e8f0; }
+        .container { max-width: 800px; margin: 20px auto; background: white; padding: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-radius: 8px; }
+        h2 { color: #1a365d; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-top: 30px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14px; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+        th { background-color: #1a365d; color: white; }
+        tr:nth-child(even) { background-color: #f8fafc; }
+        .bar-container { margin-bottom: 15px; }
+        .bar-label { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 5px; }
+        .bar-bg { background-color: #edf2f7; height: 20px; border-radius: 10px; overflow: hidden; }
+        .bar-fill { background-color: #2b6cb0; height: 100%; border-radius: 10px; }
+        .map-img { width: 100%; border-radius: 8px; margin-top: 15px; }
+        a { color: #2b6cb0; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Borough Park, Brooklyn</h1>
+        <p>Exploring Economic Mobility</p>
+        <p>Hunter College | CSCI 127 Honors Project | Guohan Zhang Chen</p>
+    </div>
+
+    <div class="container">
+        <h2>About Borough Park</h2>
+        <p>Borough Park is a vibrant neighborhood in southwestern Brooklyn, known for its rich cultural diversity and strong community ties. It has a significant Orthodox Jewish population and is home to various immigrant communities.</p>
+
+        <h2>Demographic Profile (HC 2)</h2>
+        <p>According to our HC 2 research, Borough Park has a high population density and a strong presence of family-oriented households. The community features a mix of residential and commercial areas.</p>
+        <!-- 如果你有 HC2 的具体人口数据，可以在这里替换 -->
+
+        <h2>Economic Mobility Summary (HC 3)</h2>
+        <p>Intergenerational economic mobility measures how much a child earns in adulthood compared to their parents. According to the Opportunity Atlas, this has shifted dramatically since the 1940s, where 90% of children earned more than their parents, compared to only 50% today. High-opportunity neighborhoods feature lower poverty rates, stable families, greater school opportunities, and strong social capital. The Opportunity Atlas uses census and federal tax data to track 20.5 million Americans born between 1978 and 1983, measuring the average income of children from lower-income families (25th percentile) using the variable <code>kfr_pooled_pooled_p25</code>. Research shows geography matters immensely—children who move to better neighborhoods earlier can increase their income by thousands of dollars. However, data has limitations: it excludes unauthorized immigrants and tax records may not accurately reflect the poorest households.</p>
+
+        <h2>Borough-Level Research (HC 4)</h2>
+        <p>Brooklyn exhibits stark contrasts in economic opportunity. Neighborhoods like DUMBO, Park Slope, and Brooklyn Heights thrive with median household incomes exceeding $179,000, driven by the tech industry, housing demand, and historic district status. In contrast, neighborhoods like Brownsville, East New York, and Coney Island face severe challenges, with median incomes around $45,000 and poverty rates exceeding 20%. Historical factors like redlining in the 1930s, which segregated resources and housing, and school segregation have deeply shaped these disparities. Recently, Brooklyn has implemented policy initiatives like the Bushwick 1000 workforce program and affordable housing developments to address these inequalities. Compared to other boroughs, Brooklyn's income and poverty levels are middle-range, but it stands out for its highly diverse population.</p>
+
+        <h2>Neighborhood Spotlight (HC 5)</h2>
+        <p>Below is the spotlight map of Borough Park:</p>
+        <!-- 确保你上传的图片名称为 map.png，如果不一样请修改 -->
+        <img src="map.png" alt="Borough Park Spotlight Map" class="map-img">
+
+        <h2>Data Analysis & Key Statistics (HC 7)</h2>
+        <p>In our HC 7 analysis, we found that Borough Park's average economic mobility score is <strong>0.5386</strong>. This is notably higher than the Brooklyn average (0.4469) and the NYC average (0.4522), showing strong upward mobility for children from low-income families in this area.</p>
+        
+        <div class="bar-container">
+            <div class="bar-label"><span>Borough Park Average</span> <strong>0.5386</strong></div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 53.86%;"></div></div>
+        </div>
+        <div class="bar-container">
+            <div class="bar-label"><span>Brooklyn Average</span> <strong>0.4469</strong></div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 44.69%;"></div></div>
+        </div>
+        <div class="bar-container">
+            <div class="bar-label"><span>NYC Average</span> <strong>0.4522</strong></div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 45.22%;"></div></div>
+        </div>
+
+        <h2>Sources</h2>
+        <ul>
+            <li><a href="https://opportunityatlas.org/" target="_blank">The Opportunity Atlas</a></li>
+            <li><a href="https://censusreporter.org/" target="_blank">Census Reporter</a></li>
+        </ul>
+    </div>
+
+</body>
+</html>
