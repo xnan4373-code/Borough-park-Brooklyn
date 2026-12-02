@@ -12,6 +12,7 @@ html
         .header p { margin: 5px 0; color: #e2e8f0; }
         .container { max-width: 800px; margin: 20px auto; background: white; padding: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-radius: 8px; }
         h2 { color: #1a365d; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-top: 30px; }
+        h3 { color: #2c5282; font-size: 18px; margin-top: 20px;}
         table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14px; }
         th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e2e8f0; }
         th { background-color: #1a365d; color: white; }
@@ -35,23 +36,66 @@ html
 
     <div class="container">
         <h2>About Borough Park</h2>
-        <p>Borough Park is a vibrant neighborhood in southwestern Brooklyn, known for its rich cultural diversity and strong community ties. It has a significant Orthodox Jewish population and is home to various immigrant communities. <strong>The census tracts included in this analysis are 17000, 17200, 17400, 17600, 17800, 18000, 18200, and 18400.</strong></p>
+        <p>Borough Park (officially known as the <strong>Borough Park NTA</strong>) is a vibrant neighborhood in southwestern Brooklyn. It has a significant Orthodox Jewish population and is home to various immigrant communities. The area is known for its strong community ties, bustling commercial streets like 13th Avenue, and large, family-oriented households.</p>
+        <ul>
+            <li><strong>Census Tract(s):</strong> 17000, 17200, 17400, 17600, 17800, 18000, 18200, 18400</li>
+            <li><strong>Zip Code(s):</strong> 11204, 11218, 11219, 11220</li>
+        </ul>
 
-        <h2>Demographic Profile</h2>
-        <p>According to our initial research, Borough Park has a high population density and a strong presence of family-oriented households. The community features a mix of residential and commercial areas.</p>
+        <h2>Demographic Profile (HC 2)</h2>
+        <p>According to public census data, Borough Park is characterized by a young, diverse population with large household sizes.</p>
+        
+        <h3>Demographic and Economic Comparison</h3>
+        <table>
+            <tr>
+                <th>Indicator</th>
+                <th>Borough Park Data (2024 Estimates)</th>
+            </tr>
+            <tr>
+                <td>Population</td>
+                <td>~ 196,201</td>
+            </tr>
+            <tr>
+                <td>Median Age</td>
+                <td>28.5 years</td>
+            </tr>
+            <tr>
+                <td>Median Household Income</td>
+                <td>~ $69,730</td>
+            </tr>
+            <tr>
+                <td>Poverty Rate</td>
+                <td>~ 25.7%</td>
+            </tr>
+            <tr>
+                <td>Foreign-Born Population</td>
+                <td>~ 28.2%</td>
+            </tr>
+            <tr>
+                <td>Bachelor's Degree or Higher</td>
+                <td>~ 31.5%</td>
+            </tr>
+            <tr>
+                <td>Median Home Value</td>
+                <td>~ $1,070,000</td>
+            </tr>
+        </table>
+        
+        <h3>Data Limitations & Context</h3>
+        <p>Because Borough Park has very large household sizes (often 5+ people), the per capita income and poverty rates can appear misleading when compared to areas with smaller families. The statistics presented are estimates and should be treated as regional context.</p>
 
-        <h2>Economic Mobility Summary</h2>
-        <p>Intergenerational economic mobility means how much a child earns more or less compared to their parents when they are in their adulthood. This has shifted massively since the 1940s, where 90% of children earned more than their parents, compared to only 50% today. The Opportunity Atlas uses data from every neighborhood across America to measure these outcomes, believing that where a child is raised plays a vital role. High opportunity neighborhoods have declining poverty rates, stable families, and more social capital. Research shows children who grow up a few miles apart in families with comparable incomes have very different life outcomes. However, there are limits: unauthorized immigrants are left out because they lack Social Security Numbers to match with tax data, and tax data may not reflect reality for the poorest.</p>
+        <h2>Economic Mobility Summary (HC 3)</h2>
+        <p>Intergenerational economic mobility measures how much a child earns in adulthood compared to their parents. According to the Opportunity Atlas, this has shifted dramatically since the 1940s, where 90% of children earned more than their parents, compared to only 50% today. High-opportunity neighborhoods feature lower poverty rates, stable families, greater school opportunities, and strong social capital. The Opportunity Atlas uses census and federal tax data to track 20.5 million Americans born between 1978 and 1983, measuring the average income of children from lower-income families using the variable <code>kfr_pooled_pooled_p25</code>. Research shows geography matters immensely—children who move to better neighborhoods earlier can increase their income by thousands of dollars. However, data has limitations: it excludes unauthorized immigrants and tax records may not accurately reflect the poorest households.</p>
 
-        <h2>Borough-Level Research</h2>
-        <p>In Brooklyn, neighborhoods like DUMBO, Park Slope, and Brooklyn Heights have strong economic outcomes with median household incomes exceeding $179,000, driven by tech companies, high housing demand, and commuting proximity to Manhattan. In contrast, Brownsville, East New York, and Coney Island face severe challenges with median incomes around $45,000 and high poverty rates. Historical factors like redlining in the 1930s, which segregated resources, and school segregation have deeply shaped these disparities. Brooklyn has recently implemented policy initiatives like the Bushwick 1000 workforce program and affordable housing developments. Overall, Brooklyn's economic measures are middle-range compared to the other boroughs, but it has a highly diverse population.</p>
+        <h2>Borough-Level Research (HC 4)</h2>
+        <p>Brooklyn exhibits stark contrasts in economic opportunity. Neighborhoods like DUMBO, Park Slope, and Brooklyn Heights thrive with median household incomes exceeding $179,000, driven by the tech industry, housing demand, and historic district status. In contrast, neighborhoods like Brownsville, East New York, and Coney Island face severe challenges, with median incomes around $45,000 and poverty rates exceeding 20%. Historical factors like redlining in the 1930s, which segregated resources and housing, and school segregation have deeply shaped these disparities. Recently, Brooklyn has implemented policy initiatives like the Bushwick 1000 workforce program and affordable housing developments to address these inequalities. Compared to other boroughs, Brooklyn's income and poverty levels are middle-range, but it stands out for its highly diverse population.</p>
 
-        <h2>Neighborhood Spotlight</h2>
+        <h2>Neighborhood Spotlight (HC 5)</h2>
         <p>Below is the spotlight map of Borough Park:</p>
         <img src="borough_park_spotlight.png" alt="Borough Park Spotlight Map" class="map-img">
 
-        <h2>Data Analysis & Key Statistics</h2>
-        <p>In our data analysis, we found that Borough Park's average economic mobility score is <strong>0.5386</strong>. This is notably higher than the Brooklyn average (0.4469) and the NYC average (0.4522), showing strong upward mobility for children from low-income families in this area.</p>
+        <h2>Data Analysis & Key Statistics (HC 7)</h2>
+        <p>In our HC 7 analysis, we found that Borough Park's average economic mobility score is <strong>0.5386</strong>. This is notably higher than the Brooklyn average (0.4469) and the NYC average (0.4522), showing strong upward mobility for children from low-income families in this area.</p>
         
         <div class="bar-container">
             <div class="bar-label"><span>Borough Park Average</span> <strong>0.5386</strong></div>
@@ -70,6 +114,7 @@ html
         <ul>
             <li><a href="https://opportunityatlas.org/" target="_blank">The Opportunity Atlas</a></li>
             <li><a href="https://censusreporter.org/" target="_blank">Census Reporter</a></li>
+            <li><a href="https://furmancenter.org/" target="_blank">NYU Furman Center (Neighborhood Profile)</a></li>
         </ul>
     </div>
 
